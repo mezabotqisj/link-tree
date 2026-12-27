@@ -7,21 +7,21 @@
     <meta name="description" content="Source Crocs — toko Crocs Original Reject dengan harga terjangkau. Pre-Order via WhatsApp, cek juga Instagram, TikTok & Shopee kami di sini.">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#03100a" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#02050d" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         :root {
             --purple:   #7c6ef5;
             --blue:     #4f8cff;
-            --electric: #16a34a;
+            --electric: #ca8a04;
             --indigo:   #6366f1;
             --pink:     #f5a3c7;
 
             /* Liquid Glass — latar putih */
             --bg-gradient:
-                radial-gradient(circle at 10% 4%, rgba(200,16,46,0.11), transparent 44%),
-                radial-gradient(circle at 92% 96%, rgba(22,120,70,0.13), transparent 44%),
+                radial-gradient(circle at 92% 4%, rgba(234,179,8,0.18), transparent 44%),
+                radial-gradient(circle at 8% 96%, rgba(59,130,246,0.13), transparent 44%),
                 #ffffff;
             --glass-bg:        rgba(20,20,40,0.035);
             --glass-bg-strong: rgba(20,20,40,0.07);
@@ -737,8 +737,9 @@
         @media (prefers-color-scheme: dark) {
             :root {
                 --bg-gradient:
-                    radial-gradient(circle at 88% 94%, rgba(190,18,60,0.22), transparent 46%),
-                    linear-gradient(165deg, #03100a 0%, #061a10 50%, #0a2616 100%);
+                    radial-gradient(circle at 88% 6%, rgba(234,179,8,0.20), transparent 46%),
+                    radial-gradient(circle at 10% 94%, rgba(37,99,235,0.20), transparent 46%),
+                    linear-gradient(165deg, #02050d 0%, #050b1c 50%, #0a1430 100%);
                 --glass-bg:        rgba(255,255,255,0.06);
                 --glass-bg-strong: rgba(255,255,255,0.12);
                 --glass-bg-soft:   rgba(255,255,255,0.045);
@@ -855,45 +856,45 @@
             .lang-btn:not([aria-pressed="true"]):hover { background: var(--lang-hover); color: var(--text-primary); }
         }
 
-        /* ══ Tema Natal — hanya warna & hiasan; bahan liquid glass tidak diubah ══ */
+        /* ══ Tema Tahun Baru — hanya warna & hiasan; bahan liquid glass tidak diubah ══ */
         .bio { margin-bottom: 8px; }
         .festive-note {
             font-size: 12.5px;
             font-weight: 600;
-            color: #b91c1c;
+            color: #a16207;
             margin-bottom: 24px;
         }
-        @media (prefers-color-scheme: dark) { .festive-note { color: #fca5a5; } }
+        @media (prefers-color-scheme: dark) { .festive-note { color: #fde68a; } }
 
-        /* tali permen di tepi atas kartu */
+        /* garis emas di tepi atas kartu */
         .card::before, .about-card::before {
             content: '';
             position: absolute;
             top: 0; left: 0; right: 0;
             height: 5px;
-            background: repeating-linear-gradient(45deg, #c8102e 0 10px, rgba(255,255,255,0.92) 10px 20px);
+            background: linear-gradient(90deg, #b8860b, #facc15 30%, #fef3c7 50%, #facc15 70%, #b8860b);
             pointer-events: none;
         }
 
-        /* cincin foto: putih → merah → hijau */
+        /* cincin foto: putih → emas → perak */
         .profile-img, .about-logo {
-            box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px #c8102e, 0 0 0 9px rgba(22,120,70,0.6), 0 8px 22px rgba(0,0,0,0.25);
+            box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px #d4a017, 0 0 0 9px rgba(148,163,184,0.75), 0 8px 22px rgba(0,0,0,0.25);
         }
-        .profile-badge { background: #15803d; border-color: #ffffff; color: #ffffff; }
+        .profile-badge { background: #b8860b; border-color: #ffffff; color: #ffffff; }
 
-        /* titik penanda bio & pembatas: merah-hijau bergantian */
-        .bio-dot:first-child { background: #c8102e; }
-        .bio-dot:last-child  { background: #15803d; }
+        /* titik penanda bio & pembatas: emas-perak bergantian */
+        .bio-dot:first-child { background: #d4a017; }
+        .bio-dot:last-child  { background: #94a3b8; }
         .about-divider {
             background-image:
-                radial-gradient(circle, #e11d48 1.6px, transparent 2px),
-                radial-gradient(circle, #16a34a 1.6px, transparent 2px);
+                radial-gradient(circle, #d4a017 1.6px, transparent 2px),
+                radial-gradient(circle, #94a3b8 1.6px, transparent 2px);
             background-size: 24px 12px;
             background-position: 0 center, 12px center;
         }
 
-        h1::after, .about-card h2::after { content: ' 🎄'; font-size: 0.8em; }
-        .preloader-ring { border-top-color: #c8102e; }
+        h1::after, .about-card h2::after { content: ' 🎆'; font-size: 0.8em; }
+        .preloader-ring { border-top-color: #d4a017; }
 
         /* ── Seksi Today Event (memakai bahan .card yang sama: liquid glass tidak diubah) ── */
         .today-event {
@@ -917,7 +918,7 @@
             display: flex; align-items: center; justify-content: center;
             font-size: 38px;
             border: 1px solid var(--glass-border);
-            background: linear-gradient(135deg, rgba(200,16,46,0.22), rgba(22,120,70,0.22));
+            background: linear-gradient(135deg, rgba(234,179,8,0.24), rgba(59,130,246,0.18));
             -webkit-touch-callout: none;
             -webkit-user-select: none;
             user-select: none;
@@ -936,7 +937,7 @@
             letter-spacing: 1px;
             text-transform: uppercase;
             color: #ffffff;
-            background: #c8102e;
+            background: #b8860b;
             padding: 3px 9px;
             border-radius: 20px;
             margin-bottom: 8px;
@@ -994,7 +995,7 @@
                 <span class="bio-dot"></span>
             </p>
 
-            <p class="festive-note"><span aria-hidden="true">🎄</span> <span data-i18n="festive">Selamat Natal &amp; Tahun Baru</span> <span aria-hidden="true">🎅</span></p>
+            <p class="festive-note"><span aria-hidden="true">🎆</span> <span data-i18n="festive">Selamat Tahun Baru</span> <span aria-hidden="true">🎇</span></p>
 
             <p class="links-eyebrow" data-i18n="eyebrow">Hubungi &amp; Ikuti Kami</p>
             <div class="links-container">
@@ -1056,24 +1057,28 @@
 
         <!-- TODAY EVENT: foto + tombol di kiri, informasi event di kanan -->
         <section class="card today-event" aria-labelledby="todayTitle">
-            <p class="about-section-title" id="todayTitle"><span class="section-icon-chip"><i class="fas fa-gift"></i></span> Today Event</p>
+            <p class="about-section-title" id="todayTitle"><span class="section-icon-chip"><i class="fas fa-champagne-glasses"></i></span> Today Event</p>
             <div class="today-grid">
                 <div class="today-left">
                     <div class="today-photo">
-                        <span class="today-photo-fallback" aria-hidden="true">🎁</span>
+                        <span class="today-photo-fallback" aria-hidden="true">🎉</span>
                         <!-- ✏️ EDIT DI SINI: simpan foto event sebagai event.jpg (satu folder dengan index.html) atau ganti nama file di bawah -->
-                        <img src="event.png" alt="Today Event" draggable="false" oncontextmenu="return false" onerror="this.remove()">
+                        <img src="event.jpg" alt="Today Event" draggable="false" oncontextmenu="return false" onerror="this.remove()">
                     </div>
                     <!-- ✏️ EDIT DI SINI: isi href dengan link tujuan event. Selama masih kosong, tombol menampilkan notifikasi "segera hadir". -->
-                    <a href="https://www.instagram.com/p/DghJ8jbE_-L/?img_index=5&evlk=bDNhcWNrNDg5YW91" id="eventLink" class="contact-btn today-link" target="_blank" rel="noopener" data-toast="Membuka event…" data-toast-en="Opening event…">
+                    <a href="https://www.instagram.com/source.crocs_2nd/" id="eventLink" class="contact-btn today-link" target="_blank" rel="noopener" data-toast="Membuka event…" data-toast-en="Opening event…">
                         <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="evBtn">Lihat Event</span>
                     </a>
                 </div>
                 <div class="today-right">
                     <span class="today-badge" data-i18n="evBadge">Hari Ini</span>
-                    <h3 class="today-name" data-i18n="evName">Winter Sale</h3>
-                    <p class="today-desc" data-i18n="evDesc">Happy Christmas Everyone! Diskon Potongan Harga Sampai Dengan 70RB* Event Sampai Dengan 26-12-2026</p>
-                    <p class="today-meta"><i class="fas fa-calendar-day"></i> <span id="eventDate"></span></p>
+                    <h3 class="today-name" data-i18n="evName">Giveaway End Year</h3>
+                    <p class="today-desc" data-i18n="evDesc">Special End Year, source.crocs mengadakan giveaway & diskon special End Year!</p>
+                    <!-- ✏️ EDIT DI SINI: isi tanggal event dengan format TAHUN-BULAN-TANGGAL.
+                         data-start = tanggal mulai, data-end = tanggal selesai (kosongkan data-end kalau event cuma 1 hari).
+                         Contoh: data-start="2026-12-28" data-end="2027-01-02"  →  tampil "28 Desember 2026 – 2 Januari 2027".
+                         Kalau dua-duanya dikosongkan, yang tampil adalah tanggal hari ini. -->
+                    <p class="today-meta"><i class="fas fa-calendar-day"></i> <span id="eventDate" data-start="2026-12-26" data-end="2027-01-05"></span></p>
                 </div>
             </div>
         </section>
@@ -1129,8 +1134,8 @@
             <div class="reveal-block">
                 <p class="about-section-title"><span class="section-icon-chip"><i class="fas fa-code"></i></span> <span data-i18n="secSite">Tentang Website Ini</span></p>
                 <div class="about-stats about-stats-2">
-                    <div class="stat-box"><span class="stat-num">v4.3</span><span class="stat-label" data-i18n="statVersion">Versi</span></div>
-                    <div class="stat-box"><span class="stat-num">2025</span><span class="stat-label" data-i18n="statYear">Tahun Rilis</span></div>
+                    <div class="stat-box"><span class="stat-num">v3.7</span><span class="stat-label" data-i18n="statVersion">Versi</span></div>
+                    <div class="stat-box"><span class="stat-num">2026</span><span class="stat-label" data-i18n="statYear">Tahun Rilis</span></div>
                     <div class="stat-box"><span class="stat-num" style="font-size:12px;">SRC Developer</span><span class="stat-label">Developer</span></div>
                     <div class="stat-box"><span class="stat-num" style="font-size:13px;">Liquid Glass</span><span class="stat-label" data-i18n="statDesign">Desain</span></div>
                 </div>
@@ -1177,7 +1182,7 @@
         // ── Bahasa (ID / EN) ──
         // Teks Indonesia = teks asli di HTML; terjemahan Inggris ada di kamus ini.
         const EN = {
-            festive:      'Merry Christmas & Happy New Year',
+            festive:      'Happy New Year',
             eyebrow:      'Contact & Follow Us',
             evBtn:        'View Event',
             evBadge:      'Today',
@@ -1215,11 +1220,30 @@
         document.querySelectorAll('[data-i18n-html]').forEach(el => { ID_HTML[el.dataset.i18nHtml] = el.innerHTML; });
         document.querySelectorAll('[data-i18n-aria]').forEach(el => { ID[el.dataset.i18nAria] = el.getAttribute('aria-label'); });
 
+        // ── Tanggal event: "dari tanggal ... sampai tanggal ..." (diisi lewat data-start / data-end di HTML) ──
+        function parseISODate(v) {
+            const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((v || '').trim());
+            if (!m) return null;
+            const d = new Date(+m[1], +m[2] - 1, +m[3]);   // tanggal lokal, bebas geseran zona waktu
+            return isNaN(d) ? null : d;
+        }
+        function eventDateText(el) {
+            const fmt = new Intl.DateTimeFormat(currentLang === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+            let a = parseISODate(el.dataset.start), b = parseISODate(el.dataset.end);
+            if (!a && !b) a = b = new Date();             // belum diisi → tanggal hari ini
+            else if (!a) a = b;
+            else if (!b) b = a;
+            if (b < a) [a, b] = [b, a];                   // kalau terbalik, otomatis ditukar
+            if (a.getTime() === b.getTime()) return fmt.format(a);
+            try { return fmt.formatRange(a, b); }         // mis. "28 Desember 2026 – 2 Januari 2027"
+            catch (e) { return fmt.format(a) + ' – ' + fmt.format(b); }
+        }
+
         function setDate() {
             const text = new Date().toLocaleDateString(currentLang === 'en' ? 'en-GB' : 'id-ID', { day:'numeric', month:'long', year:'numeric' });
             document.getElementById('currentDate').textContent = text;
             const ev = document.getElementById('eventDate');
-            if (ev) ev.textContent = text;        // "Today Event" = tanggal hari ini
+            if (ev) ev.textContent = eventDateText(ev);
         }
 
         function applyLang(lang) {
@@ -1301,7 +1325,7 @@
         if (eventLink && !eventLink.getAttribute('href')) {
             eventLink.addEventListener('click', (e) => {
                 e.preventDefault();
-                showToast(currentLang === 'en' ? 'No Event Today' : 'Tidak Ada Event', 1800);
+                showToast(currentLang === 'en' ? 'Event link coming soon' : 'Link event segera hadir', 1800);
             });
         }
 
